@@ -1,0 +1,9 @@
+{
+  "name": "winchester-community-centre",
+  "version": "1.0.0",
+  "description": "Winchester Community Centre Website - Old St Clement's Regeneration Hub",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
